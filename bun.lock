@@ -7,7 +7,7 @@
       "dependencies": {
         "@astrojs/markdown-remark": "^7.3.10",
         "@astrojs/starlight": "^0.43.1",
-        "@interledger/docs-design-system": "^0.15.0",
+        "@interledger/docs-design-system": "^0.15.1",
         "astro": "^7.4.13",
         "rehype-mathjax": "^7.1.0",
         "remark-math": "^6.0.0",
@@ -233,7 +233,7 @@
 
     "@img/sharp-win32-x64": ["@img/sharp-win32-x64@0.35.5", "", { "os": "win32", "cpu": "x64" }, "sha512-x76eH0vEiHlcMQu8Y8IenntaACtddpT6W0wmXtWrnKcnKI7ME5DdgqhAD6SEWOEl1v2zDvkZDhFA9KnURwpfqg=="],
 
-    "@interledger/docs-design-system": ["@interledger/docs-design-system@0.15.0", "", { "dependencies": { "mermaid": "^12.3.0" } }, "sha512-Mp6wXq76yuP4rNYE2Ow59KsmPd9R76NU11NOTaE09L2/xwc/6vy87QHMRIcf963W8vaNryDIt7omeV8KR+sLkA=="],
+    "@interledger/docs-design-system": ["@interledger/docs-design-system@0.15.1", "", { "dependencies": { "mermaid": "^12.3.0" } }, "sha512-sVIicf0nDuz+9vvevYqdx3EKsM/9siiDep+KBxnWIswKr5E51xI3hx2T9gSZkCnEl/f4Ie7E2Qk80LWXjcILmw=="],
 
     "@isaacs/nonrecursive-glob-match": ["@isaacs/nonrecursive-glob-match@1.1.0", "", {}, "sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw=="],
 
