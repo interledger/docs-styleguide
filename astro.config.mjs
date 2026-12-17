@@ -21,13 +21,15 @@ export default defineConfig({
   },
   integrations: [
     starlight({
-      title: 'Docs style guide',
+      title: 'Interledger Foundation',
+      logo: {
+        src: './src/assets/logo.svg',
+        replacesTitle: true
+      },
+      pagefind: false,
       description:
         'The style guide for all Interledger documentation sites. Because we love consistency.',
-      customCss: [
-        './node_modules/@interledger/docs-design-system/src/styles/teal-theme.css',
-        './node_modules/@interledger/docs-design-system/src/styles/ilf-docs.css'
-      ],
+      customCss: ['./src/content/style/styles.css'],
       plugins: [
         starlightLinksValidator(),
         starlightFullViewMode({
@@ -41,44 +43,10 @@ export default defineConfig({
           borderRadius: 'var(--border-radius)'
         }
       },
-      social: [
-        {
-          icon: 'github',
-          label: 'GitHub',
-          href: 'https://github.com/interledger/docs-styleguide'
-        }
-      ],
-      components: {
-        Header: './src/components/Header.astro'
-      },
       sidebar: [
         {
           label: 'Overview of doc styles',
           link: '/'
-        },
-        {
-          label: 'Style guides',
-          items: [{ autogenerate: { directory: 'content' } }]
-        },
-        {
-          label: 'Classes, styles, HTML, etc',
-          items: [{ autogenerate: { directory: 'classes' } }]
-        },
-        {
-          label: 'Shared Components',
-          items: [{ autogenerate: { directory: 'shared' } }]
-        },
-        {
-          label: 'Open Payments Components',
-          items: [{ autogenerate: { directory: 'oppm' } }]
-        },
-        {
-          label: 'Web Monetization Components',
-          items: [{ autogenerate: { directory: 'webm' } }]
-        },
-        {
-          label: 'Vale',
-          items: [{ autogenerate: { directory: 'vale' } }]
         }
       ]
     })
